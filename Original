@@ -34,12 +34,14 @@ http://r.jdshipin.com/thuYX
 
 
 #EXTINF:21 tvg-id="無綫新聞台.hk" group-title="Hong Kong 香港" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/6/62/TVBN_2017_logo.png", 無線新聞台
-https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8
+
+https://cdn6.cc.cd/163189/wxxw
+# https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8
 
 # http://r.jdshipin.com/CkuBd
 
 # good
-# https://cdn6.cc.cd/163189/wxxw
+# 
 
 # http://php.jdshipin.com/TVOD/iptv.php?id=tvbxw
 
@@ -49,7 +51,9 @@ https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8
 # https://stream1.freetv.fun/72987f3fa96af219332cc264f14fbe126748e5dae4c53c74f45f3856e926756e.ctv
 # https://stream1.freetv.fun/wu-xian-xin-wen-1.ctv
 
+#EXTINF:21 tvg-id="無綫新聞台.hk" group-title="24/7 WORLD NEWS" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/6/62/TVBN_2017_logo.png", 無線新聞台
 
+https://cdn6.cc.cd/163189/wxxw
 
 #EXTINF:-1 tvg-id="cnn" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s58646_dark_360w_270h.png" group-title="24/7 WORLD NEWS",CNN (US) 
 https://jmp2.uk/stvp-ATBD800001VA
